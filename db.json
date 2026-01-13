@@ -1,0 +1,133 @@
+{
+    "projects": [
+        "General"
+    ],
+    "transactions": [
+        {
+            "id": "27a08714-e2f3-46b1-be1a-70b54eb0f571",
+            "date": "2025-12-19",
+            "description": "swx",
+            "amount": 2.0,
+            "type": "expense",
+            "project": "General",
+            "category": ""
+        },
+        {
+            "id": "12a820d9-d833-461d-bf25-3758ea42d0d8",
+            "date": "2025-12-19",
+            "description": "swx",
+            "amount": 0.0,
+            "type": "expense",
+            "project": "General",
+            "category": ""
+        },
+        {
+            "id": "87056cc9-d861-44d2-868d-3e18c6c46dff",
+            "date": "2026-01-13",
+            "description": "go",
+            "amount": 1000.0,
+            "type": "expense",
+            "project": "General",
+            "category": ""
+        },
+        {
+            "id": "766b4c18-8f35-469d-b5f6-7f8b24d997ad",
+            "date": "2026-01-13",
+            "description": "ssmdhban",
+            "amount": 1234.0,
+            "type": "income",
+            "project": "General",
+            "category": ""
+        },
+        {
+            "id": "21c4144c-6cbf-4e3e-9c5a-f3bee05654c1",
+            "date": "2026-01-13",
+            "description": "Chicken Rice",
+            "amount": 150.0,
+            "type": "expense",
+            "accountId": "75f0d953-3b0d-4363-8ad2-36d44d532348",
+            "categoryId": "8ae20aa7-f4c5-479b-b606-482308cee533",
+            "project": "General",
+            "category": "อาหาร",
+            "createdAt": "2026-01-13T12:03:21.016448"
+        }
+    ],
+    "accounts": [
+        {
+            "id": "75f0d953-3b0d-4363-8ad2-36d44d532348",
+            "name": "เงินสด",
+            "type": "cash",
+            "icon": "💵",
+            "color": "#22c55e",
+            "initialBalance": 0,
+            "createdAt": "2026-01-13",
+            "currentBalance": 0
+        }
+    ],
+    "categories": [
+        {
+            "id": "8ae20aa7-f4c5-479b-b606-482308cee533",
+            "name": "อาหาร",
+            "icon": "🍔",
+            "color": "#f59e0b",
+            "type": "expense"
+        },
+        {
+            "id": "68be9bec-ad61-4c32-99d7-a6c7af9f0089",
+            "name": "เดินทาง",
+            "icon": "🚗",
+            "color": "#3b82f6",
+            "type": "expense"
+        },
+        {
+            "id": "8d760a85-2e2e-4d02-8628-36d357987327",
+            "name": "ช้อปปิ้ง",
+            "icon": "🛒",
+            "color": "#ec4899",
+            "type": "expense"
+        },
+        {
+            "id": "6efc6649-3bba-48f3-b34d-b7b9a13cb08e",
+            "name": "บันเทิง",
+            "icon": "🎬",
+            "color": "#8b5cf6",
+            "type": "expense"
+        },
+        {
+            "id": "3068e4ab-72a2-4f9a-bc25-8463f472da7e",
+            "name": "สุขภาพ",
+            "icon": "💊",
+            "color": "#10b981",
+            "type": "expense"
+        },
+        {
+            "id": "a286804a-dc4a-420f-a941-6c52214d880c",
+            "name": "ค่าบริการ",
+            "icon": "📱",
+            "color": "#6366f1",
+            "type": "expense"
+        },
+        {
+            "id": "73252813-55eb-4961-a3cb-2fd9f6f761f7",
+            "name": "อื่นๆ",
+            "icon": "📦",
+            "color": "#64748b",
+            "type": "expense"
+        },
+        {
+            "id": "659fd35e-03d2-41fd-9962-4084c31047bb",
+            "name": "เงินเดือน",
+            "icon": "💼",
+            "color": "#10b981",
+            "type": "income"
+        },
+        {
+            "id": "389cc470-6a29-4cbf-b8a2-e60b285108e8",
+            "name": "รายได้เสริม",
+            "icon": "💰",
+            "color": "#22c55e",
+            "type": "income"
+        }
+    ],
+    "budgets": []
+}
